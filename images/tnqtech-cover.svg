@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="TNQTECH HR Management System">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#251A12"/>
+      <stop offset="0.55" stop-color="#2A1B13"/>
+      <stop offset="1" stop-color="#351F12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.22" r="0.9">
+      <stop offset="0" stop-color="#C08A5A" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#C08A5A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3F2D20"/>
+      <stop offset="1" stop-color="#2A1B13"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9A977"/>
+      <stop offset="1" stop-color="#A96E3E"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#F6F0E6" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <circle cx="150" cy="150" r="92" fill="none" stroke="#C08A5A" stroke-opacity="0.14"/>
+  <circle cx="150" cy="150" r="64" fill="none" stroke="#D9A977" stroke-opacity="0.12"/>
+
+  <text x="64" y="84" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="15" letter-spacing="5" fill="#F6F0E6" fill-opacity="0.55">HR MANAGEMENT SYSTEM</text>
+
+  <g transform="translate(648,52)">
+    <rect x="0" y="0" width="88" height="88" rx="22" fill="#241812" stroke="#F6F0E6" stroke-opacity="0.12"/>
+    <g stroke="#C08A5A" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 36 L68 36 L62 66 L26 66 Z"/>
+      <path d="M20 36 L32 26 L56 26 L68 36"/>
+      <line x1="26" y1="44" x2="62" y2="44"/>
+      <line x1="26" y1="54" x2="62" y2="54"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="110" y="190" width="580" height="540" rx="30" fill="#241812" fill-opacity="0.35" filter="url(#soft)"/>
+    <rect x="110" y="190" width="580" height="540" rx="30" fill="url(#card)" stroke="#F6F0E6" stroke-opacity="0.1"/>
+
+    <text x="150" y="248" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="30" font-weight="800" fill="#F6F0E6">HR DASHBOARD</text>
+    <g transform="translate(540,224)">
+      <rect width="120" height="32" rx="16" fill="#C08A5A" fill-opacity="0.16" stroke="#C08A5A" stroke-opacity="0.4"/>
+      <text x="60" y="21" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="11" letter-spacing="2" fill="#E7C9A6">MONTHLY</text>
+    </g>
+    <line x1="150" y1="276" x2="650" y2="276" stroke="#F6F0E6" stroke-opacity="0.1"/>
+
+    <g font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10" letter-spacing="2" fill="#F6F0E6" fill-opacity="0.6">
+      <rect x="150" y="300" width="156" height="72" rx="16" fill="#241812" stroke="#F6F0E6" stroke-opacity="0.1"/>
+      <rect x="170" y="318" width="32" height="32" rx="9" fill="#C08A5A" fill-opacity="0.18" stroke="#C08A5A" stroke-opacity="0.4"/>
+      <g stroke="#C08A5A" stroke-width="2.5" stroke-linecap="round" fill="none">
+        <line x1="179" y1="342" x2="193" y2="342"/>
+        <line x1="179" y1="332" x2="193" y2="332"/>
+      </g>
+      <text x="214" y="334">ATTENDANCE</text>
+      <text x="214" y="352" fill-opacity="0.4">TRACKING</text>
+
+      <rect x="322" y="300" width="156" height="72" rx="16" fill="#241812" stroke="#F6F0E6" stroke-opacity="0.1"/>
+      <rect x="342" y="318" width="32" height="32" rx="9" fill="#C08A5A" fill-opacity="0.18" stroke="#C08A5A" stroke-opacity="0.4"/>
+      <g stroke="#C08A5A" stroke-width="2.5" stroke-linecap="round" fill="none">
+        <line x1="351" y1="335" x2="365" y2="335"/>
+        <line x1="358" y1="328" x2="358" y2="342"/>
+      </g>
+      <text x="386" y="334">PAYROLL</text>
+      <text x="386" y="352" fill-opacity="0.4">SALARY</text>
+
+      <rect x="494" y="300" width="156" height="72" rx="16" fill="#241812" stroke="#F6F0E6" stroke-opacity="0.1"/>
+      <rect x="514" y="318" width="32" height="32" rx="9" fill="#C08A5A" fill-opacity="0.18" stroke="#C08A5A" stroke-opacity="0.4"/>
+      <g stroke="#C08A5A" stroke-width="2.5" stroke-linecap="round" fill="none">
+        <line x1="523" y1="342" x2="537" y2="342"/>
+        <line x1="523" y1="332" x2="537" y2="332"/>
+      </g>
+      <text x="558" y="334">REPORTS</text>
+      <text x="558" y="352" fill-opacity="0.4">DASHBOARD</text>
+    </g>
+
+    <text x="150" y="420" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="11" letter-spacing="3" fill="#F6F0E6" fill-opacity="0.55">PAYROLL SUMMARY</text>
+
+    <g>
+      <rect x="160" y="462" width="24" height="66" rx="7" fill="url(#bar)" fill-opacity="0.55"/>
+      <rect x="194" y="428" width="24" height="100" rx="7" fill="url(#bar)" fill-opacity="0.7"/>
+      <rect x="228" y="482" width="24" height="46" rx="7" fill="url(#bar)" fill-opacity="0.55"/>
+      <rect x="262" y="404" width="24" height="124" rx="7" fill="#D9A977"/>
+      <rect x="296" y="442" width="24" height="86" rx="7" fill="url(#bar)" fill-opacity="0.7"/>
+      <rect x="330" y="386" width="24" height="142" rx="7" fill="url(#bar)"/>
+      <rect x="364" y="450" width="24" height="78" rx="7" fill="url(#bar)" fill-opacity="0.55"/>
+      <line x1="150" y1="536" x2="400" y2="536" stroke="#F6F0E6" stroke-opacity="0.12"/>
+    </g>
+
+    <line x1="150" y1="596" x2="650" y2="596" stroke="#F6F0E6" stroke-opacity="0.1"/>
+
+    <g>
+      <circle cx="178" cy="630" r="14" fill="#3D2B1F" stroke="#F6F0E6" stroke-opacity="0.15"/>
+      <circle cx="178" cy="670" r="14" fill="#3D2B1F" stroke="#F6F0E6" stroke-opacity="0.15"/>
+      <circle cx="178" cy="710" r="14" fill="#3D2B1F" stroke="#C08A5A" stroke-opacity="0.6"/>
+      <circle cx="200" cy="625" r="5" fill="#C08A5A"/>
+      <rect x="210" y="622" width="150" height="10" rx="5" fill="#F6F0E6" fill-opacity="0.22"/>
+      <rect x="210" y="640" width="90" height="8" rx="4" fill="#F6F0E6" fill-opacity="0.1"/>
+      <rect x="210" y="662" width="150" height="10" rx="5" fill="#F6F0E6" fill-opacity="0.22"/>
+      <rect x="210" y="680" width="90" height="8" rx="4" fill="#F6F0E6" fill-opacity="0.1"/>
+      <rect x="210" y="702" width="150" height="10" rx="5" fill="#F6F0E6" fill-opacity="0.22"/>
+      <rect x="210" y="720" width="90" height="8" rx="4" fill="#F6F0E6" fill-opacity="0.1"/>
+      <rect x="588" y="618" width="60" height="24" rx="12" fill="#C08A5A" fill-opacity="0.16" stroke="#C08A5A" stroke-opacity="0.4"/>
+      <text x="618" y="635" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10" letter-spacing="1" fill="#E7C9A6">ACTIVE</text>
+    </g>
+  </g>
+
+  <text x="100" y="866" font-family="'Manrope','Segoe UI',Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="-2" fill="#F6F0E6">TNQTECH HR</text>
+  <text x="106" y="902" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="13" letter-spacing="4" fill="#C08A5A">ATTENDANCE · SALARY · REPORTS</text>
+</svg>
