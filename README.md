@@ -59,12 +59,4 @@ A responsive gym website.
 
    npm run dev
 
-## Live Demo
 
-YOUR_DEPLOYED_WEBSITE_URL
-
-## Contact
-
-- GitHub: YOUR_GITHUB_PROFILE
-- LinkedIn: YOUR_LINKEDIN_PROFILE
-- Email: YOUR_EMAIL
