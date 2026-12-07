@@ -1,0 +1,407 @@
+/* ==========================================================================
+   Balaganesh V — Dark Obsidian & Acid Lime Reference Design System
+   Reference Tokens: #080808 / #111111 / #161616 / #1F1F1F / #FFFFFF / #A8FF1A
+   ========================================================================== */
+
+:root {
+    --bg: #080808;
+    --bg-alt: #0E0E0E;
+    --surface: #121212;
+    --card: #161616;
+    --line: #202020;
+    --line-strong: #2E2E2E;
+    --ink: #FFFFFF;
+    --silver: #B8B8B8;
+    --muted: #7C7C7C;
+    --lime: #A8FF1A;
+    --lime-soft: rgba(168, 255, 26, 0.14);
+
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-x: clip;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+    background: var(--lime);
+    color: #050505;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+    background: #282828;
+    border-radius: 999px;
+    border: 2px solid var(--bg);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--lime);
+}
+
+:focus-visible {
+    outline: 2px solid var(--lime);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* ---------- Scroll Progress ---------- */
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--lime), #D6FF80);
+    transform: scaleX(0);
+    transform-origin: left;
+    z-index: 90;
+    pointer-events: none;
+}
+
+/* ---------- Top Navigation (Reference Segmented Box Layout) ---------- */
+.site-header {
+    background: rgba(8, 8, 8, 0.82);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.site-header.is-scrolled {
+    background: rgba(8, 8, 8, 0.94);
+    border-bottom-color: var(--line-strong);
+}
+
+.nav-segmented {
+    border: 1px solid var(--line);
+    background: #0C0C0C;
+}
+.nav-cell {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.62rem 1.25rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--muted);
+    border-right: 1px solid var(--line);
+    transition: color 0.25s ease, background-color 0.25s ease;
+    white-space: nowrap;
+}
+@media (max-width: 1023px) {
+    .nav-cell {
+        padding: 0.52rem 0.4rem;
+        font-size: 0.72rem;
+    }
+}
+.nav-cell:last-child {
+    border-right: none;
+}
+.nav-cell:hover {
+    color: var(--ink);
+    background: #141414;
+}
+.nav-cell.active {
+    color: var(--ink);
+    background: #181818;
+}
+.nav-cell.active::after {
+    content: '';
+    position: absolute;
+    left: 20%;
+    right: 20%;
+    bottom: 0;
+    height: 1.5px;
+    background: var(--lime);
+}
+
+.nav-contact-btn {
+    border: 1px solid var(--line-strong);
+    background: linear-gradient(180deg, #1A1A1A 0%, #101010 100%);
+    color: var(--ink);
+    transition: border-color 0.25s ease, background 0.25s ease, color 0.25s ease, transform 0.25s var(--ease-out);
+}
+.nav-contact-btn:hover {
+    border-color: var(--lime);
+    color: var(--lime);
+    transform: translateY(-1px);
+}
+
+/* ---------- Hero Section (Exact Reference Composition) ---------- */
+.hero-surface {
+    background:
+        radial-gradient(ellipse 68% 48% at 50% 28%, rgba(255, 255, 255, 0.04), transparent 70%),
+        radial-gradient(ellipse 40% 30% at 50% 60%, rgba(168, 255, 26, 0.035), transparent 72%),
+        var(--bg);
+}
+
+.hero-grid-bg {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 72px 72px;
+    -webkit-mask-image: radial-gradient(ellipse 82% 66% at 50% 42%, #000 18%, transparent 78%);
+    mask-image: radial-gradient(ellipse 82% 66% at 50% 42%, #000 18%, transparent 78%);
+}
+
+.hero-solid-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: clamp(2.1rem, 8.2vw, 6.1rem);
+    font-weight: 800;
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+    color: var(--ink);
+}
+.hero-name-lime {
+    color: var(--lime);
+}
+
+.hero-outline-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: clamp(2rem, 7.9vw, 6.45rem);
+    font-weight: 800;
+    line-height: 0.96;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 1.25px rgba(255, 255, 255, 0.48);
+    user-select: none;
+}
+
+@media (max-width: 639px) {
+    .hero-outline-title {
+        -webkit-text-stroke-width: 1px;
+    }
+}
+
+/* Outlined cutout portrait treatment */
+.hero-cutout-img {
+    filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.92));
+}
+
+.grayscale-media {
+    filter: grayscale(100%) contrast(1.06);
+    transition: transform 0.65s var(--ease-out), filter 0.45s ease;
+}
+.hover-color-card:hover .grayscale-media,
+.hover-color-card:focus-within .grayscale-media,
+.grayscale-media:hover {
+    filter: grayscale(0%) contrast(1.04) saturate(1.08);
+}
+
+/* ---------- About Me Double-Click 3D Flip Card ---------- */
+.about-flip-stage {
+    perspective: 1200px;
+    touch-action: manipulation;
+    user-select: none;
+}
+.about-flip-inner {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    transform-style: preserve-3d;
+    transition: transform 0.75s var(--ease-out);
+}
+.about-flip-stage.is-flipped .about-flip-inner {
+    transform: rotateY(180deg);
+}
+.about-flip-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+.about-flip-back {
+    transform: rotateY(180deg);
+}
+
+/* ---------- Reference Acid-Lime "Let's Connect" Pill CTA ---------- */
+.btn-lime-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.45rem 0.5rem 0.45rem 1.35rem;
+    border-radius: 9999px;
+    background: var(--lime);
+    color: #060606;
+    font-size: 0.84rem;
+    font-weight: 700;
+    box-shadow: 0 18px 42px -12px rgba(168, 255, 26, 0.55);
+    transition: transform 0.28s var(--ease-out), box-shadow 0.28s ease, background-color 0.25s ease;
+}
+.btn-lime-cta:hover {
+    transform: translateY(-2px);
+    background: #B9FF42;
+    box-shadow: 0 22px 50px -10px rgba(168, 255, 26, 0.72);
+}
+.btn-lime-cta .cta-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9999px;
+    background: #080808;
+    color: var(--ink);
+    transition: transform 0.28s var(--ease-out), color 0.25s ease;
+}
+.btn-lime-cta:hover .cta-circle {
+    transform: rotate(12deg) scale(1.05);
+    color: var(--lime);
+}
+
+.btn-dark-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 600;
+    transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease, transform 0.25s var(--ease-out);
+}
+.btn-dark-pill:hover {
+    transform: translateY(-2px);
+    border-color: var(--lime);
+    color: var(--lime);
+    background: #171717;
+}
+
+/* ---------- Marquee ---------- */
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marqueeScroll 32s linear infinite;
+}
+.marquee-track:hover {
+    animation-play-state: paused;
+}
+@keyframes marqueeScroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* ---------- Starburst Accent ---------- */
+.starburst {
+    display: inline-block;
+    color: var(--lime);
+    line-height: 1;
+}
+
+/* ---------- Social Circle Buttons ---------- */
+.social-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 9999px;
+    border: 1px solid var(--line-strong);
+    background: #141414;
+    color: var(--ink);
+    transition: transform 0.25s var(--ease-out), background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+.social-circle:hover,
+.social-circle.is-lime {
+    background: var(--lime);
+    border-color: var(--lime);
+    color: #080808;
+    transform: translateY(-2px);
+}
+.social-circle.is-lime:hover {
+    background: #BDFF4D;
+}
+
+/* ---------- Bento & Project Showcase Cards ---------- */
+.bento-card {
+    background: linear-gradient(180deg, #131313 0%, #0C0C0C 100%);
+    border: 1px solid var(--line);
+    transition: border-color 0.3s ease;
+}
+.bento-card:hover {
+    border-color: #363636;
+}
+
+.project-card {
+    background: #111111;
+    border: 1px solid var(--line);
+    transition: border-color 0.35s ease, transform 0.35s var(--ease-out);
+}
+.project-card:hover {
+    border-color: rgba(168, 255, 26, 0.45);
+}
+.project-card:hover .project-img {
+    transform: scale(1.045);
+    filter: grayscale(0%) contrast(1.04);
+}
+.project-card:hover .project-arrow {
+    transform: translate(3px, -3px);
+}
+
+.tech-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.32rem 0.78rem;
+    border-radius: 9999px;
+    border: 1px solid var(--line-strong);
+    background: #151515;
+    color: var(--silver);
+    font-size: 0.74rem;
+    font-weight: 500;
+    transition: border-color 0.22s ease, color 0.22s ease;
+}
+.tech-pill:hover {
+    border-color: var(--lime);
+    color: var(--lime);
+}
+
+/* ---------- Toast ---------- */
+#copy-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 1.5rem;
+    z-index: 95;
+    transform: translate(-50%, 14px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s var(--ease-out), transform 0.25s var(--ease-out);
+}
+#copy-toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* ---------- Reduced Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    .marquee-track { animation: none; }
+}
