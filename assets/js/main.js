@@ -16,11 +16,48 @@
     renderIcons();
 
     // ============================================================
+    // Mobile Menu Toggle (Three-Line Icon)
+    // ============================================================
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    const setMenuIcon = (name) => {
+        const icon = document.getElementById('menu-icon');
+        if (icon) icon.setAttribute('data-lucide', name);
+        renderIcons();
+    };
+
+    const closeMenu = () => {
+        if (!mobileMenu) return;
+        mobileMenu.classList.add('hidden');
+        if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+        setMenuIcon('menu');
+    };
+
+    if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            if (isOpen) {
+                closeMenu();
+            } else {
+                mobileMenu.classList.remove('hidden');
+                menuBtn.setAttribute('aria-expanded', 'true');
+                setMenuIcon('x');
+            }
+        });
+        mobileMenu.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeMenu();
+        });
+    }
+
+    // ============================================================
     // Sticky Navbar & Active Section Highlight
     // ============================================================
     const header = document.getElementById('site-header');
     const sections = Array.from(document.querySelectorAll('main section[data-nav-section]'));
     const navLinks = Array.from(document.querySelectorAll('.nav-cell'));
+    const mobileNavLinks = Array.from(document.querySelectorAll('.mobile-nav-link'));
 
     const updateNav = () => {
         if (header) header.classList.toggle('is-scrolled', window.scrollY > 20);
@@ -36,6 +73,11 @@
             link.classList.toggle('active', active);
             if (active) link.setAttribute('aria-current', 'page');
             else link.removeAttribute('aria-current');
+        });
+        mobileNavLinks.forEach((link) => {
+            const active = link.getAttribute('href') === '#' + current;
+            link.classList.toggle('text-lime', active);
+            link.classList.toggle('text-silver', !active);
         });
     };
     window.addEventListener('scroll', updateNav, { passive: true });
